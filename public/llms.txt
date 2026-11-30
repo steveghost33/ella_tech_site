@@ -12,19 +12,21 @@ All plans are flat-fee: one set build price plus one flat monthly care plan (hos
 
 Guarantee: if the site and Google Business Profile are not live within 2 weeks of the client providing content, the client gets a free month of monitoring.
 
+See the plans: https://www.ellatechsolutions.com/#services
+
 Book a free 30-minute consultation: https://cal.com/ella-tech-7ze7wk or call (313) 474-1772.
 
 ## Who We Serve
 
 **Primary:** Local, service-based businesses that depend on nearby customers finding them and calling.
 
-**Also:** Nonprofits with annual budgets between $500,000 and $5 million (mission-driven pricing available for verified 501(c)(3) organizations) and small businesses needing CRM, Microsoft 365, AI workflow, or training help.
+**Also:** Small businesses needing CRM, Microsoft 365, AI workflow, or training help, and nonprofits with annual budgets between $500,000 and $5 million (mission-driven pricing available for verified 501(c)(3) organizations).
 
 **Not served:** Schools, K-12 programs, and school districts.
 
 ## Additional Services
 
-- [Website Creation and Redesign](https://www.ellatechsolutions.com/services/website-design): Custom websites for nonprofits and small businesses, 4 to 8 weeks, responsive design, donation and lead-capture integration, post-launch training included.
+- [Website Creation and Redesign](https://www.ellatechsolutions.com/services/website-design): Custom websites for small businesses and nonprofits. Local service businesses on a Get Found, Get Called, or Own the Area plan go live within 2 weeks of providing content. Larger custom projects are scoped on the consultation. Responsive design, lead-capture integration, and post-launch training included.
 - [CRM Strategy and Setup](https://www.ellatechsolutions.com/services/crm-setup): Platform selection, configuration, data migration, and staff training for Salesforce NPSP, HubSpot, Bloomerang, and similar tools.
 - [AI Workflow Integration and AI Literacy Training](https://www.ellatechsolutions.com/services/ai-workflow): Workflow audit, automation implementation using existing tools, and practical AI literacy training for staff with no technical background.
 - [Staff Technology Training](https://www.ellatechsolutions.com/services/staff-training): Live and self-paced training on tools organizations already use, in plain language without assuming a technical background.
@@ -34,12 +36,23 @@ Book a free 30-minute consultation: https://cal.com/ella-tech-7ze7wk or call (31
 
 ## About the Founder
 
-Steven Bowman founded Ella Tech Solutions after approximately 15 years as an IT leader and program director inside nonprofits and large organizations across Michigan. He serves as CTO of Ella Tech Solutions, delivering technology strategy and implementation directly to nonprofits and small businesses across the United States.
+Steven Bowman founded Ella Tech Solutions after approximately 15 years as an IT leader and program director inside nonprofits and large organizations across Michigan. He serves as CTO of Ella Tech Solutions, delivering websites, local SEO, and technology implementation directly to small businesses and nonprofits across the United States.
 
 ## Audience-Specific Pages
 
-- [Nonprofit Technology Consulting](https://www.ellatechsolutions.com/services/nonprofits)
 - [Small Business Technology Consulting](https://www.ellatechsolutions.com/services/small-business)
+- [Entrepreneurs](https://www.ellatechsolutions.com/services/entrepreneurs)
+- [Nonprofit Technology Consulting](https://www.ellatechsolutions.com/services/nonprofits)
+- [Grant Writing and Grant Readiness](https://www.ellatechsolutions.com/services/grant-writing)
+
+## Answers and Guides
+
+- [FAQ: plans, pricing, timelines, and AEO](https://www.ellatechsolutions.com/faq)
+- [Why Your Small Business Isn't Showing Up in Local Search (And How to Fix It)](https://www.ellatechsolutions.com/blog/why-your-business-isnt-showing-up-in-local-search)
+- [App Store Optimization Basics](https://www.ellatechsolutions.com/blog/app-store-optimization-basics)
+- [What a Good Nonprofit Website Actually Needs](https://www.ellatechsolutions.com/blog/nonprofit-website-mistakes)
+- [How to Set Up a CRM for a Nonprofit](https://www.ellatechsolutions.com/blog/how-to-set-up-crm-for-nonprofit)
+- [Free Tech Health Check](https://www.ellatechsolutions.com/tech-health-check)
 
 ## Contact
 
@@ -50,6 +63,6 @@ Steven Bowman founded Ella Tech Solutions after approximately 15 years as an IT 
 
 ## Optional
 
-- [Blog: Technology Strategy for Nonprofits and Small Businesses](https://www.ellatechsolutions.com/blog)
-- [Web Projects Portfolio](https://www.ellatechsolutions.com/web-projects)
+- [Blog: Technology Strategy for Small Businesses and Nonprofits](https://www.ellatechsolutions.com/blog)
+- [Web Projects](https://www.ellatechsolutions.com/web-projects)
 - [Tech Solutions Overview](https://www.ellatechsolutions.com/tech-solutions)

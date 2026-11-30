@@ -7,10 +7,10 @@ import { SITE_URL } from "../../data/site.js";
 const schema = {
   "@context": "https://schema.org",
   "@type": "Service",
-  name: "Grant Writing & Grant Readiness Services for Nonprofits and Small Businesses",
+  name: "Grant Writing & Grant Readiness Services for Small Businesses and Nonprofits",
   serviceType: "Grant Writing",
   description:
-    "Ella Tech Solutions provides grant research, proposal writing, and grant readiness consulting for nonprofits and small businesses, plus the reporting systems and data infrastructure that keep grants in compliance after they're awarded.",
+    "Ella Tech Solutions provides grant research, proposal writing, and grant readiness consulting for small businesses and nonprofits, plus the reporting systems and data infrastructure that keep grants in compliance after they're awarded.",
   provider: {
     "@type": "LocalBusiness",
     name: "Ella Tech Solutions",
@@ -53,7 +53,7 @@ const faqSchema = {
       name: "Can you help with grant reporting after we're awarded funding?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes. Because Ella Tech Solutions also builds CRM and data systems for nonprofits and small businesses, we can set up the tracking your organization needs to report outcomes accurately and on time, not just write the original proposal. This is often the part that causes the most stress after an award, and it's where our technology background helps most.",
+        text: "Yes. Because Ella Tech Solutions also builds CRM and data systems for small businesses and nonprofits, we can set up the tracking your organization needs to report outcomes accurately and on time, not just write the original proposal. This is often the part that causes the most stress after an award, and it's where our technology background helps most.",
       },
     },
     {
@@ -84,7 +84,7 @@ function GrantWriting() {
     <>
       <PageSEO
         title="Grant Writing & Grant Readiness | Ella Tech Solutions"
-        description="Grant research, proposal writing, and grant readiness consulting for nonprofits and small businesses, plus the reporting systems that keep awarded grants in compliance. Detroit-based."
+        description="Grant research, proposal writing, and grant readiness consulting for small businesses and nonprofits, plus the reporting systems that keep awarded grants in compliance. Detroit-based."
         canonical={`${SITE_URL}/services/grant-writing`}
         schema={[schema, faqSchema, breadcrumbSchema]}
       />
@@ -95,9 +95,9 @@ function GrantWriting() {
           {/* Page Header */}
           <div className="container mb-16 max-w-3xl mx-auto">
             <p className="text-p1 text-sm font-semibold uppercase tracking-[0.18em] mb-4">Nonprofit &amp; Small Business Services</p>
-            <h1 className="h2 text-p4 mb-6">Grant Writing & Grant Readiness for Nonprofits and Small Businesses</h1>
+            <h1 className="h2 text-p4 mb-6">Grant Writing & Grant Readiness for Small Businesses and Nonprofits</h1>
             <p className="body-1 text-p5">
-              Ella Tech Solutions provides grant research, proposal writing, and grant readiness consulting for nonprofits and small businesses, plus the reporting systems and data infrastructure that keep grants in compliance after they're awarded. Most grant writers stop once the proposal is submitted. We stay involved because the technology side, tracking outcomes, pulling reports, documenting impact, is usually where organizations and businesses struggle most.
+              Ella Tech Solutions provides grant research, proposal writing, and grant readiness consulting for small businesses and nonprofits, plus the reporting systems and data infrastructure that keep grants in compliance after they're awarded. Most grant writers stop once the proposal is submitted. We stay involved because the technology side, tracking outcomes, pulling reports, documenting impact, is usually where organizations and businesses struggle most.
             </p>
           </div>
 
@@ -134,7 +134,7 @@ function GrantWriting() {
             <div className="rounded-2xl bg-s3/10 border border-s3/20 p-8">
               <p className="caption text-p3 mb-3 uppercase tracking-wide">Why we do this alongside CRM and data work</p>
               <p className="body-1 text-p5">
-                Most grant writers hand you a submitted proposal and disappear. We've spent 15 years building the CRM and reporting systems nonprofits and small businesses use to track donors, customers, programs, and outcomes, so when a grant gets awarded, we already know how to set up the tracking a funder expects. The writing gets you the grant. The systems keep you in compliance and in a strong position for the next one.
+                Most grant writers hand you a submitted proposal and disappear. We've spent 15 years building the CRM and reporting systems small businesses and nonprofits use to track donors, customers, programs, and outcomes, so when a grant gets awarded, we already know how to set up the tracking a funder expects. The writing gets you the grant. The systems keep you in compliance and in a strong position for the next one.
               </p>
             </div>
           </div>
@@ -181,7 +181,7 @@ function GrantWriting() {
                 </div>
                 <div>
                   <dt className="h5 text-p4 mb-2">Can you help with grant reporting after we're awarded funding?</dt>
-                  <dd className="body-1 text-p5">Yes. Because Ella Tech Solutions also builds CRM and data systems for nonprofits and small businesses, we can set up the tracking you need to report outcomes accurately and on time, not just write the original proposal. This is often the part that causes the most stress after an award, and it's where our technology background helps most.</dd>
+                  <dd className="body-1 text-p5">Yes. Because Ella Tech Solutions also builds CRM and data systems for small businesses and nonprofits, we can set up the tracking you need to report outcomes accurately and on time, not just write the original proposal. This is often the part that causes the most stress after an award, and it's where our technology background helps most.</dd>
                 </div>
                 <div>
                   <dt className="h5 text-p4 mb-2">Do you charge per grant or on retainer?</dt>

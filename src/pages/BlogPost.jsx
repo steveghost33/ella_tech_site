@@ -73,7 +73,7 @@ function BlogPost() {
   return (
     <>
       <PageSEO
-        title={`${post.title} | Ella Tech Solutions`}
+        title={post.seoTitle || `${post.title} | Ella Tech Solutions`}
         description={post.metaDescription}
         canonical={canonicalUrl}
         ogImage={`${SITE_URL}${post.featuredImage}`}
@@ -144,6 +144,11 @@ function BlogPost() {
               <Button href="https://cal.com/ella-tech-7ze7wk" containerClassName="inline-block mx-auto">
                 {post.ctaButton}
               </Button>
+              {post.showPlansLink && (
+                <p className="body-2 text-p5 mt-6">
+                  <Link to="/#services" className="text-p1 hover:underline">Or see the three flat-fee plans</Link>
+                </p>
+              )}
             </div>
 
             {/* Related posts */}

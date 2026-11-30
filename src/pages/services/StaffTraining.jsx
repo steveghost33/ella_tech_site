@@ -7,10 +7,10 @@ import { SITE_URL } from "../../data/site.js";
 const schema = {
   "@context": "https://schema.org",
   "@type": "Service",
-  name: "Staff Technology Training for Nonprofits and Small Businesses",
+  name: "Staff Technology Training for Small Businesses and Nonprofits",
   serviceType: "Technology Consulting",
   description:
-    "Ella Tech Solutions delivers live and self-paced technology training for nonprofit and small business staff on the tools their organizations already use, in plain language without assuming a technical background.",
+    "Ella Tech Solutions delivers live and self-paced technology training for small business and nonprofit staff on the tools their organizations already use, in plain language without assuming a technical background.",
   provider: {
     "@type": "LocalBusiness",
     name: "Ella Tech Solutions",
@@ -76,7 +76,7 @@ function StaffTraining() {
     <>
       <PageSEO
         title="Staff Technology Training | Ella Tech Solutions"
-        description="Ella Tech Solutions delivers live and self-paced technology training for nonprofit and small business staff, in plain language, no tech background required."
+        description="Ella Tech Solutions delivers live and self-paced technology training for small business and nonprofit staff, in plain language, no tech background required."
         canonical={`${SITE_URL}/services/staff-training`}
         schema={[schema, faqSchema, breadcrumbSchema]}
       />
@@ -86,9 +86,9 @@ function StaffTraining() {
 
           {/* Page Header */}
           <div className="container mb-16 max-w-3xl mx-auto">
-            <h1 className="h2 text-p4 mb-6">Staff Technology Training for Nonprofits and Small Businesses</h1>
+            <h1 className="h2 text-p4 mb-6">Staff Technology Training for Small Businesses and Nonprofits</h1>
             <p className="body-1 text-p5">
-              Ella Tech Solutions delivers live and self-paced technology training for nonprofit and small business staff on the tools their organizations already use, in plain language without assuming a technical background.
+              Ella Tech Solutions delivers live and self-paced technology training for small business and nonprofit staff on the tools their organizations already use, in plain language without assuming a technical background.
             </p>
           </div>
 

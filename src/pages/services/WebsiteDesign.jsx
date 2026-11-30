@@ -7,10 +7,10 @@ import { SITE_URL } from "../../data/site.js";
 const schema = {
   "@context": "https://schema.org",
   "@type": "Service",
-  name: "Website Creation and Redesign for Nonprofits and Small Businesses",
-  serviceType: "Technology Consulting",
+  name: "Website Design and Local SEO for Small Businesses",
+  serviceType: "Website Design and Local SEO",
   description:
-    "Ella Tech Solutions builds and redesigns websites for nonprofits and small businesses nationwide, creating fast, mobile-first sites that clearly communicate the organization's mission and convert visitors into donors, clients, or program participants.",
+    "Ella Tech Solutions builds fast, mobile-friendly websites for small businesses and local service businesses, set up so customers nearby can find them on Google and call. Nonprofits get the same build, with donation and program sign-up flows. Offered on three flat-fee plans: Get Found, Get Called, and Own the Area.",
   provider: {
     "@type": "LocalBusiness",
     name: "Ella Tech Solutions",
@@ -26,10 +26,10 @@ const faqSchema = {
   mainEntity: [
     {
       "@type": "Question",
-      name: "How much does a nonprofit website redesign cost?",
+      name: "How much does a small business website cost?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Pricing is scoped per project based on number of pages, custom functionality, and organization type. Ella Tech Solutions offers mission-driven pricing for verified 501(c)(3) nonprofits. Book a free consultation for a project quote.",
+        text: "Each plan has one flat build price and one flat monthly care plan, quoted in writing on a free 30-minute consultation. No hourly billing. Verified 501(c)(3) nonprofits can ask about mission-driven pricing.",
       },
     },
     {
@@ -53,7 +53,7 @@ const faqSchema = {
       name: "Does the website project include SEO?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Every project includes basic on-page SEO: page titles, meta descriptions, heading structure, image alt text, and page speed optimization. Ongoing SEO strategy is available as a separate service.",
+        text: "Every plan includes on-page SEO: page titles, meta descriptions, heading structure, image alt text, and page speed optimization. Get Called and Own the Area add expanded local SEO and AEO so AI tools can recommend you.",
       },
     },
     {
@@ -73,7 +73,7 @@ const breadcrumbSchema = {
   itemListElement: [
     { "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` },
     { "@type": "ListItem", position: 2, name: "Services", item: `${SITE_URL}/tech-solutions` },
-    { "@type": "ListItem", position: 3, name: "Website Design", item: `${SITE_URL}/services/website-design` },
+    { "@type": "ListItem", position: 3, name: "Website Design and Local SEO", item: `${SITE_URL}/services/website-design` },
   ],
 };
 
@@ -83,8 +83,8 @@ function WebsiteDesign() {
   return (
     <>
       <PageSEO
-        title="Website Design &amp; Redesign | Ella Tech Solutions"
-        description="Ella Tech Solutions builds and redesigns websites for nonprofits and small businesses: responsive design, donation flow integration, on-page SEO, training."
+        title="Website Design &amp; Local SEO for Small Businesses | Ella Tech"
+        description="Websites built to get local service businesses found on Google and called. Flat-fee plans, live within 2 weeks of content. Nonprofit sites too."
         canonical={`${SITE_URL}/services/website-design`}
         schema={[schema, faqSchema, breadcrumbSchema]}
       />
@@ -94,10 +94,13 @@ function WebsiteDesign() {
 
           {/* Page Header */}
           <div className="container mb-16 max-w-3xl mx-auto">
-            <h1 className="h2 text-p4 mb-6">Website Creation and Redesign for Nonprofits and Small Businesses</h1>
-            <p className="body-1 text-p5">
-              Ella Tech Solutions builds and redesigns websites for nonprofits and small businesses nationwide, creating fast, mobile-first sites that clearly communicate the organization's mission and convert visitors into donors, clients, or program participants.
+            <h1 className="h2 text-p4 mb-6">Website Design and Local SEO for Small Businesses</h1>
+            <p className="body-1 text-p5 mb-8">
+              Ella Tech Solutions builds fast, mobile-friendly websites for small businesses and local service businesses, set up so customers nearby can find you on Google and call. Nonprofits get the same build, with donation and program sign-up flows.
             </p>
+            <Button to="/#services" containerClassName="inline-block">
+              See the three plans
+            </Button>
           </div>
 
           {/* Who This Is For */}
@@ -105,10 +108,10 @@ function WebsiteDesign() {
             <div className="rounded-2xl border border-s3/40 bg-s2/50 p-8">
               <h2 className="h3 text-p4 mb-4">Who this is for</h2>
               <ul className="list-disc pl-5 space-y-3 body-1 text-p5">
-                <li>Nonprofits with outdated websites that no longer reflect the organization's current programs or branding.</li>
-                <li>Organizations losing donors because the donation flow is broken, confusing, or not mobile-friendly.</li>
-                <li>Small businesses with unprofessional or DIY websites that do not generate leads or accurately represent the business to prospective clients.</li>
-                <li>Organizations whose websites are difficult for staff to update without calling a developer.</li>
+                <li>Small businesses with DIY or outdated websites that do not bring in calls or leads.</li>
+                <li>Local service businesses that do not show up when people nearby search for what they do.</li>
+                <li>Businesses whose website is hard to update without calling a developer.</li>
+                <li>Nonprofits whose site no longer matches their programs, or whose donation flow is broken or hard to use on a phone.</li>
               </ul>
             </div>
           </div>
@@ -118,6 +121,7 @@ function WebsiteDesign() {
             <div className="rounded-2xl border border-s3/40 bg-s2/50 p-8">
               <h2 className="h3 text-p4 mb-4">What is included</h2>
               <ul className="list-disc pl-5 space-y-3 body-1 text-p5">
+                <li>Google Business Profile setup and a local SEO foundation on the Get Found, Get Called, and Own the Area plans.</li>
                 <li>Discovery session to document audience, goals, content structure, and required functionality before any design work begins.</li>
                 <li>Responsive design built to perform on mobile, tablet, and desktop without separate mobile builds.</li>
                 <li>Donation form, lead capture, or program sign-up integration matched to the organization's existing payment processor or CRM tools.</li>
@@ -133,7 +137,7 @@ function WebsiteDesign() {
             <div className="rounded-2xl border border-s3/40 bg-s2/50 p-8">
               <h2 className="h3 text-p4 mb-4">Typical engagement length</h2>
               <p className="body-1 text-p5">
-                Most website projects run 4 to 8 weeks from kickoff to launch, depending on the number of pages, the complexity of integrations, and how quickly the client can provide content, feedback, and approvals. Projects with a clear content plan and timely review cycles typically complete closer to the 4-week end of that range. Projects with more pages or custom functionality run closer to 8 weeks.
+                On a Get Found, Get Called, or Own the Area plan, your site and Google Business Profile go live within 2 weeks of you providing content, or you get a free month of monitoring. Larger custom builds, such as nonprofit sites with donation and program integrations, usually run 4 to 8 weeks.
               </p>
             </div>
           </div>
@@ -144,8 +148,8 @@ function WebsiteDesign() {
               <h2 className="h3 text-p4 mb-6">Frequently asked questions</h2>
               <dl className="space-y-6">
                 <div>
-                  <dt className="h5 text-p4 mb-2">How much does a nonprofit website redesign cost?</dt>
-                  <dd className="body-1 text-p5">Pricing is scoped per project based on number of pages, custom functionality, and organization type. Ella Tech Solutions offers mission-driven pricing for verified 501(c)(3) nonprofits. Book a free consultation for a project quote.</dd>
+                  <dt className="h5 text-p4 mb-2">How much does a small business website cost?</dt>
+                  <dd className="body-1 text-p5">Each plan has one flat build price and one flat monthly care plan, quoted in writing on a free 30-minute consultation. No hourly billing. Verified 501(c)(3) nonprofits can ask about mission-driven pricing.</dd>
                 </div>
                 <div>
                   <dt className="h5 text-p4 mb-2">Do you use website templates or build custom sites?</dt>
@@ -157,7 +161,7 @@ function WebsiteDesign() {
                 </div>
                 <div>
                   <dt className="h5 text-p4 mb-2">Does the website project include SEO?</dt>
-                  <dd className="body-1 text-p5">Every project includes basic on-page SEO: page titles, meta descriptions, heading structure, image alt text, and page speed optimization. Ongoing SEO strategy is available as a separate service.</dd>
+                  <dd className="body-1 text-p5">Every plan includes on-page SEO: page titles, meta descriptions, heading structure, image alt text, and page speed optimization. Get Called and Own the Area add expanded local SEO and AEO so AI tools can recommend you.</dd>
                 </div>
                 <div>
                   <dt className="h5 text-p4 mb-2">What information do we need before starting a website project?</dt>

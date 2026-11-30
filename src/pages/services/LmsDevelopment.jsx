@@ -7,10 +7,10 @@ import { SITE_URL } from "../../data/site.js";
 const schema = {
   "@context": "https://schema.org",
   "@type": "Service",
-  name: "LMS and Microlearning Development for Nonprofits and Small Businesses",
+  name: "LMS and Microlearning Development for Small Businesses and Nonprofits",
   serviceType: "Technology Consulting",
   description:
-    "Ella Tech Solutions selects and implements Learning Management Systems (LMS) for nonprofits and small businesses, builds SCORM-compliant microlearning content using Articulate 360, and trains administrators to manage the platform independently.",
+    "Ella Tech Solutions selects and implements Learning Management Systems (LMS) for small businesses and nonprofits, builds SCORM-compliant microlearning content using Articulate 360, and trains administrators to manage the platform independently.",
   provider: {
     "@type": "LocalBusiness",
     name: "Ella Tech Solutions",
@@ -76,7 +76,7 @@ function LmsDevelopment() {
     <>
       <PageSEO
         title="LMS &amp; Microlearning Development | Ella Tech Solutions"
-        description="Ella Tech Solutions selects and implements Learning Management Systems for nonprofits and small businesses. SCORM-compliant course development included."
+        description="Ella Tech Solutions selects and implements Learning Management Systems for small businesses and nonprofits. SCORM-compliant course development included."
         canonical={`${SITE_URL}/services/lms-development`}
         schema={[schema, faqSchema, breadcrumbSchema]}
       />
@@ -86,9 +86,9 @@ function LmsDevelopment() {
 
           {/* Page Header */}
           <div className="container mb-16 max-w-3xl mx-auto">
-            <h1 className="h2 text-p4 mb-6">LMS and Microlearning Development for Nonprofits and Small Businesses</h1>
+            <h1 className="h2 text-p4 mb-6">LMS and Microlearning Development for Small Businesses and Nonprofits</h1>
             <p className="body-1 text-p5">
-              Ella Tech Solutions selects and implements Learning Management Systems (LMS) for nonprofits and small businesses, builds SCORM-compliant microlearning content using Articulate 360, and trains administrators to manage the platform independently.
+              Ella Tech Solutions selects and implements Learning Management Systems (LMS) for small businesses and nonprofits, builds SCORM-compliant microlearning content using Articulate 360, and trains administrators to manage the platform independently.
             </p>
           </div>
 

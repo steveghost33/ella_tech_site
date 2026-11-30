@@ -7,10 +7,10 @@ import { SITE_URL } from "../../data/site.js";
 const schema = {
   "@context": "https://schema.org",
   "@type": "Service",
-  name: "CRM Setup and Strategy for Nonprofits and Small Businesses",
+  name: "CRM Setup and Strategy for Small Businesses and Nonprofits",
   serviceType: "Technology Consulting",
   description:
-    "Ella Tech Solutions implements CRM (Customer Relationship Management) systems for nonprofits and small businesses, handling platform selection, configuration, data migration from spreadsheets or a previous system, and staff training so the system is actually adopted.",
+    "Ella Tech Solutions implements CRM (Customer Relationship Management) systems for small businesses and nonprofits, handling platform selection, configuration, data migration from spreadsheets or a previous system, and staff training so the system is actually adopted.",
   provider: {
     "@type": "LocalBusiness",
     name: "Ella Tech Solutions",
@@ -53,7 +53,7 @@ const faqSchema = {
       name: "How long does CRM implementation take?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Most CRM implementations for nonprofits and small businesses take 6 to 12 weeks from contract to staff training completion. The timeline depends on the volume and complexity of existing data, the number of staff to train, and how many custom workflows need to be configured.",
+        text: "Most CRM implementations for small businesses and nonprofits take 6 to 12 weeks from contract to staff training completion. The timeline depends on the volume and complexity of existing data, the number of staff to train, and how many custom workflows need to be configured.",
       },
     },
     {
@@ -83,8 +83,8 @@ function CrmSetup() {
   return (
     <>
       <PageSEO
-        title="CRM Setup for Nonprofits &amp; Small Business | Ella Tech"
-        description="Ella Tech Solutions implements CRM systems for nonprofits and small businesses: platform selection, configuration, data migration, and staff training."
+        title="CRM Setup for Small Business &amp; Nonprofits | Ella Tech"
+        description="Ella Tech Solutions implements CRM systems for small businesses and nonprofits: platform selection, configuration, data migration, and staff training."
         canonical={`${SITE_URL}/services/crm-setup`}
         schema={[schema, faqSchema, breadcrumbSchema]}
       />
@@ -94,9 +94,9 @@ function CrmSetup() {
 
           {/* Page Header */}
           <div className="container mb-16 max-w-3xl mx-auto">
-            <h1 className="h2 text-p4 mb-6">CRM Setup and Strategy for Nonprofits and Small Businesses</h1>
+            <h1 className="h2 text-p4 mb-6">CRM Setup and Strategy for Small Businesses and Nonprofits</h1>
             <p className="body-1 text-p5">
-              Ella Tech Solutions implements CRM (Customer Relationship Management) systems for nonprofits and small businesses, handling platform selection, configuration, data migration from spreadsheets or a previous system, and staff training so the system is actually adopted.
+              Ella Tech Solutions implements CRM (Customer Relationship Management) systems for small businesses and nonprofits, handling platform selection, configuration, data migration from spreadsheets or a previous system, and staff training so the system is actually adopted.
             </p>
           </div>
 
@@ -156,7 +156,7 @@ function CrmSetup() {
                 </div>
                 <div>
                   <dt className="h5 text-p4 mb-2">How long does CRM implementation take?</dt>
-                  <dd className="body-1 text-p5">Most CRM implementations for nonprofits and small businesses take 6 to 12 weeks from contract to staff training completion. The timeline depends on the volume and complexity of existing data, the number of staff to train, and how many custom workflows need to be configured.</dd>
+                  <dd className="body-1 text-p5">Most CRM implementations for small businesses and nonprofits take 6 to 12 weeks from contract to staff training completion. The timeline depends on the volume and complexity of existing data, the number of staff to train, and how many custom workflows need to be configured.</dd>
                 </div>
                 <div>
                   <dt className="h5 text-p4 mb-2">What platforms does Ella Tech Solutions work with?</dt>

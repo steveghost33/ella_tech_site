@@ -29,17 +29,19 @@ const Footer = () => {
       {/* Audience nav row */}
       <div className="border-t border-s3/20">
         <div className="container py-6 flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
-          <a href="/web-projects" className="text-p5 text-sm opacity-60 hover:opacity-100 transition-opacity whitespace-nowrap">See Our Website Work</a>
+          <a href="/services/website-design" className="text-p5 text-sm opacity-60 hover:opacity-100 transition-opacity whitespace-nowrap">Websites &amp; Local SEO</a>
           <span className="opacity-20 text-p5 hidden sm:block">|</span>
           <a href="/services/small-business" className="text-p5 text-sm opacity-60 hover:opacity-100 transition-opacity whitespace-nowrap">Small Business Websites</a>
+          <span className="opacity-20 text-p5 hidden sm:block">|</span>
+          <a href="/services/entrepreneurs" className="text-p5 text-sm opacity-60 hover:opacity-100 transition-opacity whitespace-nowrap">Entrepreneur Websites</a>
+          <span className="opacity-20 text-p5 hidden sm:block">|</span>
+          <a href="/web-projects" className="text-p5 text-sm opacity-60 hover:opacity-100 transition-opacity whitespace-nowrap">See Our Website Work</a>
+          <span className="opacity-20 text-p5 hidden sm:block">|</span>
+          <a href="/tech-solutions" className="text-p5 text-sm opacity-60 hover:opacity-100 transition-opacity whitespace-nowrap">Tech Setup &amp; CRM</a>
           <span className="opacity-20 text-p5 hidden sm:block">|</span>
           <a href="/services/nonprofits" className="text-p5 text-sm opacity-60 hover:opacity-100 transition-opacity whitespace-nowrap">Nonprofit Websites</a>
           <span className="opacity-20 text-p5 hidden sm:block">|</span>
           <a href="/services/grant-writing" className="text-p5 text-sm opacity-60 hover:opacity-100 transition-opacity whitespace-nowrap">Grant Writing</a>
-          <span className="opacity-20 text-p5 hidden sm:block">|</span>
-          <a href="/services/entrepreneurs" className="text-p5 text-sm opacity-60 hover:opacity-100 transition-opacity whitespace-nowrap">Entrepreneur Websites</a>
-          <span className="opacity-20 text-p5 hidden sm:block">|</span>
-          <a href="/tech-solutions" className="text-p5 text-sm opacity-60 hover:opacity-100 transition-opacity whitespace-nowrap">Tech Setup &amp; CRM</a>
           <span className="opacity-20 text-p5 hidden sm:block">|</span>
           <a href="/blog" className="text-p5 text-sm opacity-60 hover:opacity-100 transition-opacity whitespace-nowrap">Blog</a>
         </div>

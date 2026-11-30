@@ -7,10 +7,10 @@ import { SITE_URL } from "../../data/site.js";
 const schema = {
   "@context": "https://schema.org",
   "@type": "Service",
-  name: "Digital Strategy Consulting Sessions for Nonprofits and Small Businesses",
+  name: "Digital Strategy Consulting Sessions for Small Businesses and Nonprofits",
   serviceType: "Technology Consulting",
   description:
-    "Ella Tech Solutions delivers focused digital strategy sessions for nonprofits and small businesses, providing a technology audit, gap analysis, and prioritized action plan in a 30-to-60 minute consultation with no long-term commitment required.",
+    "Ella Tech Solutions delivers focused digital strategy sessions for small businesses and nonprofits, providing a technology audit, gap analysis, and prioritized action plan in a 30-to-60 minute consultation with no long-term commitment required.",
   provider: {
     "@type": "LocalBusiness",
     name: "Ella Tech Solutions",
@@ -76,7 +76,7 @@ function DigitalStrategy() {
     <>
       <PageSEO
         title="Digital Strategy Sessions | Ella Tech Solutions"
-        description="Ella Tech Solutions delivers focused digital strategy sessions for nonprofits and small businesses: technology audit, gap analysis, and an action plan."
+        description="Ella Tech Solutions delivers focused digital strategy sessions for small businesses and nonprofits: technology audit, gap analysis, and an action plan."
         canonical={`${SITE_URL}/services/digital-strategy`}
         schema={[schema, faqSchema, breadcrumbSchema]}
       />
@@ -86,9 +86,9 @@ function DigitalStrategy() {
 
           {/* Page Header */}
           <div className="container mb-16 max-w-3xl mx-auto">
-            <h1 className="h2 text-p4 mb-6">Digital Strategy Consulting Sessions for Nonprofits and Small Businesses</h1>
+            <h1 className="h2 text-p4 mb-6">Digital Strategy Consulting Sessions for Small Businesses and Nonprofits</h1>
             <p className="body-1 text-p5">
-              Ella Tech Solutions delivers focused digital strategy sessions for nonprofits and small businesses, providing a technology audit, gap analysis, and prioritized action plan in a 30-to-60 minute consultation with no long-term commitment required.
+              Ella Tech Solutions delivers focused digital strategy sessions for small businesses and nonprofits, providing a technology audit, gap analysis, and prioritized action plan in a 30-to-60 minute consultation with no long-term commitment required.
             </p>
           </div>
 

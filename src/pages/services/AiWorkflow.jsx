@@ -86,7 +86,7 @@ function AiWorkflow() {
 
           {/* Page Header */}
           <div className="container mb-16 max-w-3xl mx-auto">
-            <h1 className="h2 text-p4 mb-6">AI Workflow Integration and AI Literacy Training for Nonprofits and Small Businesses</h1>
+            <h1 className="h2 text-p4 mb-6">AI Workflow Integration and AI Literacy Training for Small Businesses and Nonprofits</h1>
             <p className="body-1 text-p5">
               Ella Tech Solutions audits organizational workflows to identify where AI tools can reduce repetitive administrative tasks, implements the automations using tools the organization already has, and delivers AI literacy training so staff can use the tools confidently.
             </p>

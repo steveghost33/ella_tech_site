@@ -7,10 +7,10 @@ import { SITE_URL } from "../../data/site.js";
 const schema = {
   "@context": "https://schema.org",
   "@type": "Service",
-  name: "Microsoft 365 Implementation for Nonprofits and Small Businesses",
+  name: "Microsoft 365 Implementation for Small Businesses and Nonprofits",
   serviceType: "Technology Consulting",
   description:
-    "Ella Tech Solutions implements Microsoft 365 for nonprofits and small businesses, including business email, Teams, SharePoint, and OneDrive, with permissions configuration and staff training so the tools are actually used after setup.",
+    "Ella Tech Solutions implements Microsoft 365 for small businesses and nonprofits, including business email, Teams, SharePoint, and OneDrive, with permissions configuration and staff training so the tools are actually used after setup.",
   provider: {
     "@type": "LocalBusiness",
     name: "Ella Tech Solutions",
@@ -84,7 +84,7 @@ function Microsoft365() {
     <>
       <PageSEO
         title="Microsoft 365 Implementation | Ella Tech Solutions"
-        description="Ella Tech Solutions implements Microsoft 365 for nonprofits and small businesses: business email, Teams, SharePoint, and OneDrive setup with training."
+        description="Ella Tech Solutions implements Microsoft 365 for small businesses and nonprofits: business email, Teams, SharePoint, and OneDrive setup with training."
         canonical={`${SITE_URL}/services/microsoft-365`}
         schema={[schema, faqSchema, breadcrumbSchema]}
       />
@@ -94,9 +94,9 @@ function Microsoft365() {
 
           {/* Page Header */}
           <div className="container mb-16 max-w-3xl mx-auto">
-            <h1 className="h2 text-p4 mb-6">Microsoft 365 Implementation for Nonprofits and Small Businesses</h1>
+            <h1 className="h2 text-p4 mb-6">Microsoft 365 Implementation for Small Businesses and Nonprofits</h1>
             <p className="body-1 text-p5">
-              Ella Tech Solutions implements Microsoft 365 for nonprofits and small businesses, including business email, Teams, SharePoint, and OneDrive, with permissions configuration and staff training so the tools are actually used after setup.
+              Ella Tech Solutions implements Microsoft 365 for small businesses and nonprofits, including business email, Teams, SharePoint, and OneDrive, with permissions configuration and staff training so the tools are actually used after setup.
             </p>
           </div>
 

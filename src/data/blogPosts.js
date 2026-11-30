@@ -2,6 +2,7 @@ export const blogPosts = [
   {
     id: 1,
     slug: "how-to-set-up-crm-for-nonprofit",
+    seoTitle: "How to Set Up a CRM for a Nonprofit | Ella Tech",
     title: "How to Set Up a CRM for a Nonprofit Without Overcomplicating It",
     metaDescription:
       "Most nonprofits fail at CRM before they pick a tool. Here's what actually matters.",
@@ -99,6 +100,7 @@ export const blogPosts = [
   {
     id: 2,
     slug: "nonprofit-website-mistakes",
+    seoTitle: "What a Good Nonprofit Website Needs | Ella Tech",
     title: "What a Good Nonprofit Website Actually Needs (And What Wastes Your Budget)",
     metaDescription: "Three reasons nonprofit websites fail. Here's what actually converts.",
     excerpt:
@@ -185,6 +187,8 @@ export const blogPosts = [
   {
     id: 3,
     slug: "why-your-business-isnt-showing-up-in-local-search",
+    seoTitle: "Why Your Business Isn't Showing Up in Local Search | Ella Tech",
+    showPlansLink: true,
     title: "Why Your Small Business Isn't Showing Up in Local Search (And How to Fix It)",
     metaDescription:
       "Most small business SEO problems aren't algorithm problems. Here's what actually keeps a site invisible in local search.",
@@ -256,6 +260,7 @@ export const blogPosts = [
   {
     id: 4,
     slug: "app-store-optimization-basics",
+    seoTitle: "App Store Optimization Basics for Small Budgets | Ella Tech",
     title: "App Store Optimization Basics: Getting Your App Found Without a Big Budget",
     metaDescription:
       "ASO isn't paid ads. It's the difference between an app nobody finds and one that shows up when people are already looking for it.",

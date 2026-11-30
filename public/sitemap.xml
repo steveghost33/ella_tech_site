@@ -4,14 +4,14 @@
   <!-- Core pages -->
   <url>
     <loc>https://www.ellatechsolutions.com/</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
 
   <url>
     <loc>https://www.ellatechsolutions.com/faq</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -40,28 +40,28 @@
   <!-- Blog posts -->
   <url>
     <loc>https://www.ellatechsolutions.com/blog/how-to-set-up-crm-for-nonprofit</loc>
-    <lastmod>2026-05-11</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://www.ellatechsolutions.com/blog/nonprofit-website-mistakes</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://www.ellatechsolutions.com/blog/why-your-business-isnt-showing-up-in-local-search</loc>
-    <lastmod>2026-07-20</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://www.ellatechsolutions.com/blog/app-store-optimization-basics</loc>
-    <lastmod>2026-07-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -71,12 +71,12 @@
     <loc>https://www.ellatechsolutions.com/services/nonprofits</loc>
     <lastmod>2026-05-20</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.7</priority>
   </url>
 
   <url>
     <loc>https://www.ellatechsolutions.com/services/small-business</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -91,56 +91,56 @@
   <!-- Service-specific pages -->
   <url>
     <loc>https://www.ellatechsolutions.com/services/website-design</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <priority>1.0</priority>
   </url>
 
   <url>
     <loc>https://www.ellatechsolutions.com/services/crm-setup</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
     <loc>https://www.ellatechsolutions.com/services/ai-workflow</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
     <loc>https://www.ellatechsolutions.com/services/staff-training</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://www.ellatechsolutions.com/services/lms-development</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://www.ellatechsolutions.com/services/microsoft-365</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://www.ellatechsolutions.com/services/digital-strategy</loc>
-    <lastmod>2026-05-20</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
     <loc>https://www.ellatechsolutions.com/services/grant-writing</loc>
-    <lastmod>2026-08-11</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -158,21 +158,6 @@
     <lastmod>2026-11-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
-
-  <!-- Legal (low priority) -->
-  <url>
-    <loc>https://www.ellatechsolutions.com/terms-of-use</loc>
-    <lastmod>2026-05-20</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.2</priority>
-  </url>
-
-  <url>
-    <loc>https://www.ellatechsolutions.com/legal</loc>
-    <lastmod>2026-05-20</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.2</priority>
   </url>
 
 </urlset>
