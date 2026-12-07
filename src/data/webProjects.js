@@ -70,40 +70,7 @@ export const webProjects = [
       ],
     },
   },
-  {
-    title: "Build by Steven",
-    img: "/images/projects/build-by-steven.png",
-    desc:
-      "A personal brand and portfolio website focused on clear project presentation, responsive performance, and a polished client-facing experience.",
-    tags: ["React", "Tailwind CSS", "Vite"],
-    link: "https://www.buildbysteven.com",
-    internal: false,
-    skills: {
-      Languages: [
-        "JavaScript (JSX): all source code: components, pages, sections, and data",
-        "CSS: global styles via src/index.css",
-        "HTML: index.html entry point",
-        "SVG / XML: icons, social logos, and background graphics",
-      ],
-      "Frameworks & Libraries": [
-        "React 19: UI framework",
-        "React Router DOM v7: client-side routing",
-        "Tailwind CSS v3: utility-first styling",
-        "react-scroll: smooth in-page anchor scrolling",
-        "clsx: conditional className utility",
-      ],
-      "Build & Tooling": [
-        "Vite 6: dev server and bundler",
-        "PostCSS + Autoprefixer: CSS processing pipeline",
-        "ESLint: code linting and style enforcement",
-      ],
-      Architecture: [
-        "Fully static frontend: no backend, no database, pure SPA",
-        "Component library: Button, ProjectCard, SectionHeading, SocialLink, ThemeToggle, and more",
-        "Static data layer: all content sourced from src/data/portfolio.js",
-      ],
-    },
-  },
+
   {
     title: "Tone Finder",
     img: "/images/projects/tone-finder.png",

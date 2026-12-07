@@ -1,6 +1,6 @@
 # Ella Tech Solutions
 
-> Ella Tech Solutions is a Detroit-based web design and local SEO firm. It builds mobile-friendly websites and runs the local SEO and AEO (AI answer engine optimization) work that helps local service businesses such as plumbers, HVAC, auto repair, towing, and salons get found on Google and recommended by AI tools like ChatGPT. Founded by Steven Bowman. Serves clients nationwide. Also provides CRM setup, Microsoft 365 implementation, AI workflow integration, staff training, and LMS development.
+> Ella Tech Solutions is a Detroit-based web design and local SEO firm. It builds mobile-friendly websites and runs the local SEO and AEO (AI answer engine optimization) work that helps local service businesses such as plumbers, HVAC, auto repair, towing, and salons get found on Google and recommended by AI tools like ChatGPT. Serves clients nationwide. Also provides CRM setup, Microsoft 365 implementation, AI workflow integration, staff training, and LMS development.
 
 ## Plans and Pricing
 
@@ -33,10 +33,6 @@ Book a free 30-minute consultation: https://cal.com/ella-tech-7ze7wk or call (31
 - [LMS and Microlearning Development](https://www.ellatechsolutions.com/services/lms-development): LMS platform selection and implementation, SCORM-compliant course development in Articulate 360, administrator training.
 - [Microsoft 365 Implementation](https://www.ellatechsolutions.com/services/microsoft-365): Business email, Teams, SharePoint, and OneDrive setup with permissions configuration and staff training.
 - [Paid Digital Strategy Sessions](https://www.ellatechsolutions.com/services/digital-strategy): Focused 30-to-60 minute consultation delivering a technology audit and prioritized action plan, no long-term commitment required.
-
-## About the Founder
-
-Steven Bowman founded Ella Tech Solutions after approximately 15 years as an IT leader and program director inside nonprofits and large organizations across Michigan. He serves as CTO of Ella Tech Solutions, delivering websites, local SEO, and technology implementation directly to small businesses and nonprofits across the United States.
 
 ## Audience-Specific Pages
 
