@@ -2,13 +2,6 @@ import { Link } from "react-router-dom";
 
 const audiences = [
   {
-    heading: "Nonprofits",
-    description:
-      "Organizations growing faster than their current technology can support. We build CRMs your staff actually use, websites that communicate your mission clearly, AI tools that save time without requiring a technical background, and grant writing support to help fund it all. Mission-driven pricing is available for verified 501(c)(3) organizations.",
-    link: "/services/nonprofits",
-    linkLabel: "Nonprofit services",
-  },
-  {
     heading: "Small Businesses",
     description:
       "Service-based businesses that need practical technology setup and staff training without enterprise contracts or long retainers. Common projects include website redesigns, CRM setup, Microsoft 365 implementation, AI workflow automation, and grant writing for SBA, state, and local funding programs.",
@@ -21,6 +14,13 @@ const audiences = [
       "Early-stage founders and independent operators who need the right technology stack from the start, not patched together as they grow. We help with website builds, CRM selection, automation, and digital strategy tailored to where you are right now.",
     link: "/services/entrepreneurs",
     linkLabel: "Entrepreneur services",
+  },
+  {
+    heading: "Nonprofits",
+    description:
+      "Organizations growing faster than their current technology can support. We build CRMs your staff actually use, websites that communicate your mission clearly, AI tools that save time without requiring a technical background, and grant writing support to help fund it all. Mission-driven pricing is available for verified 501(c)(3) organizations.",
+    link: "/services/nonprofits",
+    linkLabel: "Nonprofit services",
   },
 ];
 
